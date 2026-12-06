@@ -1,0 +1,4 @@
+# Keepsake & Co. storefront
+Install Node.js 20+; run `npm install` and `npm run dev`, then open http://localhost:3000. Deploy by uploading this directory to GitHub and importing the repository into Vercel (Next.js preset). Run `npm run build` before production deployment.
+
+This is a frontend MVP. Cart is stored in browser localStorage; no orders, accounts, payments, uploads, admin, shipping, or database integration yet. Checkout intentionally disabled. Prices other than ticket prices are proposals. Product photos are cropped from the generated design mockup; replace with real authorized product photos before launch. Logo cropped from supplied brand artwork. Add real product specifications, shipping, returns, privacy and terms before accepting orders. Future backend: Supabase with row-level security and server-side Stripe Checkout, authoritative prices and verified webhooks. Never store secret keys in client code.
